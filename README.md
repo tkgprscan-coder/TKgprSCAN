@@ -104,4 +104,3 @@ Die Analyse läuft auf einem Server, zum Hochladen der SGY-Dateien ist Internet 
 - Website: https://tkgprscan.com
 - Email: tkgprscan@gmail.com
 - Telegram: https://t.me/tkgprscan
-- Phone: +995593169580
